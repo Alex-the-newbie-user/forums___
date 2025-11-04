@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Связаться с нами</h1>
+    <p>
+        <a href="contact.html">Связаться</a> |
+        <a href="register.html">Регистрация</a> |
+        <a href="order.html">Заказ</a>
+    </p>
+    <fieldset>
+        <legend>Контактные данные</legend>
+        <p>
+            <label for="name">Имя*:</label>
+            <input id="name" type="text" required>
+        </p>
+         <p>
+            <label for="name">E-mail*:</label>
+            <input id="name" type="email" required>
+        </p>
+    </fieldset>
+    <fieldset>
+        <legend>Сообщение</legend>
+        <p>
+            <label for="name">Тема:</label>
+            <select name="" id="">
+                <option value="1">Вопрос</option>
+                <option value="2">Предложение</option>
+                <option value="3">Ошибка на сайте</option>
+            </select>
+        </p>
+        <p>
+            <label for="name">Текст*</label><br>
+            <textarea name="" id="" required placeholder="Напишите что-нибудь..."></textarea>
+        </p>
+        <p>
+            <label><input type="checkbox" required>Согласен(-на) на обработку данных*</label>
+        </p>
+    </fieldset>
+    <button type="submit">Отправить</button>
+    <button type="reset">Очистить</button>
+    <p>*Обязательное поле!</p>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Онлайн-заказ еды</h1>
+    <p>
+        <a href="contact.html">Связаться</a> |
+        <a href="register.html">Регистрация</a> |
+        <a href="order.html">Заказ</a>
+    </p>
+    <fieldset>
+        <legend>Клиент</legend>
+        <p>
+            <label for="name">Имя*:</label>
+            <input id="name" type="text" required>
+        </p>
+        <p>
+            <label for="name">Номер телефона*:</label>
+            <input id="name" type="tel" required>
+        </p>
+        <p>
+            <label for="name">Комментарий к заказу*:</label><br>
+            <textarea name="" id="" required></textarea>
+        </p>
+    </fieldset>
+    <fieldset>
+        <legend>Пицца</legend>
+        <p>
+            <label for="name"><b>Размер:</b></label><br>
+            <input type="radio">20 см<br>
+            <input type="radio">25 см<br>
+            <input type="radio">30 см<br>
+            <input type="radio">35 см<br>
+        </p>
+        <p>
+            <label for="name"><b>Начинки:</b></label><br>
+            <input type="checkbox">Сыр<br>
+            <input type="checkbox">Томатный соус<br>
+            <input type="checkbox">Колбаса<br>
+            <input type="checkbox">Сырные бортики<br>
+        </p>
+        <p>
+            <label for="name">Количество*:</label>
+            <input type="number" required placeholder="1">
+        </p>
+    </fieldset>
+    <fieldset>
+        <legend>Напиток</legend>
+        <p>
+            <label for="name">Выберите напиток(-и): </label><br>
+            <input type="checkbox">Вода без газа<br>
+            <input type="checkbox">Вода с газом<br>
+            <input type="checkbox">Вода с газом и с минералами<br>
+            <input type="checkbox">Апельсиновый сок<br>
+            <input type="checkbox">Лимонад<br>
+            <input type="checkbox">Чёрный чай со вкусом лимона<br>
+            <input type="checkbox">Зелёный чай со вкусом манго<br>
+            <input type="checkbox">Зелёный чай<br>
+            <input type="checkbox">Дюшес<br>
+            <input type="checkbox">Мохито<br>
+            <input type="checkbox">Кола<br>
+        </p>
+    </fieldset>
+    <p><button type="submit">Оформить заказ</button> <button type="reset">Очистить</button></p>
+    <p>*Обязательное поле!</p>
+</body>
+</html>
